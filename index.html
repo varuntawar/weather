@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkySense</title>
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- fontfamily -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="weather-card">
+        <div class="search">
+            <input id="cityInput" type="text" placeholder="Enter location">
+            <button id="searchBtn">Search</button>
+
+        </div>
+        <div class="weatherInfo">
+            <h4 id="status">..Today Weather info..</h4>
+            <div class="image">
+                <img id="weatherIcon" src="./assets/sun.png" alt="">
+            </div>
+            <h1 id="tempreature">40°C</h1>
+            <p id="location">📍Indore📍</p>
+            <p id="region">📍Madhya Pradesh📍</p>
+
+            <div class="details-pack">
+                <div class="detail1">
+                    <p id="humidity">💧  Humidity: 62%</p>
+                    <p id="wind">🌬️  Wind: 15 km/h </p>
+                </div>
+                <div class="details2">
+                    <p id="pressure">🌡️  Pressure : 867 hPa</p>
+                    <p id="feels-like">🕐  Feels Like: 30°C</p>
+                </div>
+            </div>
+
+            
+
+        </div>
+
+    </div>
+    
+
+
+    <script src="./weather.js"></script>
+</body>
+</html>
